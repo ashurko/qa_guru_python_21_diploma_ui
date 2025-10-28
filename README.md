@@ -15,20 +15,19 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/selenium/selenium-original.svg" height="70" width="70"/>
   <img width="9%" title="Selene" src="data/logo/selene.png" alt="selene"/>
   <img width="8%" title="Allure Report" src="data/logo/allure_report.png" alt="allure">
-  <img width="8%" title="Allure Testops" src="data/logo/allure_testops.png" alt="alluretest">
   <img width="8%" title="Selenoid" src="data/logo/selenoid.png" alt="selenoid">
 </p>
 
 ## <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="20" width="20"> Запуск тестов локально
 
-1) Клонировать репозиторий: git clone https://github.com/ashurko/qa_guru_python_21_hw14_pre-diploma.git
+1) Клонировать репозиторий: git clone https://github.com/ashurko/qa_guru_python_21_diploma_ui.git
 2) Установить зависимости: pip install -r requirements.txt
 3) Запуск тестов с генерацией отчетов Allure: pytest --alluredir=reports/allure-results
 
 ##   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jenkins/jenkins-original.svg" height="20" width="20"/> Создание сборки на удаленном сервере - Jenkins
 
 1) Авторизоваться в Jenkins
-2) Перейти в джобу https://jenkins.autotests.cloud/job/anton_shurko_hw14/
+2) Перейти в джобу https://jenkins.autotests.cloud/job/anton_shurko_diploma_UI/
 3) Для запуска тестов в Jenkins нажать "Build With Parameters"
 4) Выбрать необходимые параметры
 5) Нажать Run Build
@@ -51,10 +50,6 @@
 allure serve reports/allure-results
 ```
 
-Для просмотра результатов тестового запуска в Allure TestOps необходимо кликнуть на соответствующую ему иконку в джобе Jenkins
-
-<p><img title="allure_testops" src="data/logo/job_testops.png"></p>БУДЕТ ДОПОЛНЕНО
-<p><img title="allure_testops" src="data/logo/img_testops.png"></p>БУДЕТ ДОПОЛНЕНО
 
 
 ## <img width="4%" title="tg" src="data/logo/tg.png"> Интеграция с Telegram в Jenkins для автоматической отправки результатов тестового прогона через бота
