@@ -9,21 +9,18 @@ from utils import attach
 
 DEFAULT_BROWSER_VERSION = "128.0"
 
+
 def pytest_addoption(parser):
     parser.addoption(
         '--browser_version',
         default='128.0'
     )
 
+
 @pytest.fixture(scope='session', autouse=True)
 def load_env():
     load_dotenv()
 
-# @pytest.fixture(scope='function', autouse=True)
-# def browser_open():
-#     browser.open('https://playrix.com/')
-#     yield
-#     browser.quit()
 
 @pytest.fixture(scope="function", autouse=True)
 def setup_browser(request):
@@ -47,8 +44,8 @@ def setup_browser(request):
     url = os.getenv('URL')
 
     driver = webdriver.Remote(
-        command_executor = f"https://{login}:{password}@{url}/wd/hub",
-        options = options
+        command_executor=f"https://{login}:{password}@{url}/wd/hub",
+        options=options
     )
     browser.config.driver = driver
 
